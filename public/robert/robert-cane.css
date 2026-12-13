@@ -1,0 +1,9 @@
+.rc-host{position:relative;width:100%;height:100%;pointer-events:none}
+.rc-svg{width:100%;height:100%;display:block;overflow:visible}
+.rc-plate{position:absolute;left:62%;bottom:16%;transform:translateX(-30px);opacity:0;transition:opacity .45s ease,transform .6s cubic-bezier(.2,1.4,.4,1);
+  background:linear-gradient(135deg,#0b1f4a,#12346e);color:#fff;border-radius:14px;padding:.45em 1.1em .5em 1.2em;
+  font:700 clamp(18px,2.6vw,46px)/1.05 "Trebuchet MS",system-ui,sans-serif;box-shadow:0 0 0 4px #e9f6ff,0 0 26px #7fd3ff;
+  border-left:18px solid transparent;border-image:repeating-linear-gradient(135deg,#d0021b 0 10px,#fff 10px 20px) 1;white-space:nowrap}
+.rc-plate b{display:block;letter-spacing:.02em;text-shadow:0 0 12px #9fe3ff}
+.rc-plate span{display:block;font-weight:600;font-size:.55em;color:#bfe9ff;text-transform:uppercase;letter-spacing:.18em;margin-top:.2em}
+.rc-plate.on{opacity:1;transform:none}

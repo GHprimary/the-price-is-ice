@@ -1,0 +1,6 @@
+node_modules
+tools/node_modules
+screenshots-out
+logs-*.txt
+research/img-raw
+*.log

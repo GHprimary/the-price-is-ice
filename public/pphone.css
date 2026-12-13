@@ -1,0 +1,27 @@
+/* The Price Is Ice — phone */
+#root{gap:8px!important}
+.ttl{font-family:"Mountains of Christmas",var(--font);font-size:36px;text-align:center;background:linear-gradient(180deg,#fff,#bfefff 50%,#4cc4ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 8px #8fe3ff)}
+.card2 h2{color:#ffe27a}.card2 b{color:#ffe27a}
+.itr{display:grid;grid-template-columns:72px minmax(0,1fr) 78px;align-items:center;gap:10px;padding:3px 8px}
+.itr img{width:70px;height:70px;border-radius:12px;background:#fff;object-fit:contain}
+.itn{min-width:0}.itn small{display:block;font-size:13px;letter-spacing:2px;color:#9fe6ff;font-weight:800;line-height:1}.itn b{display:block;font-size:19px;line-height:1.1;color:#fff;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pdisp{display:flex;align-items:center;justify-content:center;border-radius:18px;background:#02101f;border:3px solid #8fe3ff;box-shadow:inset 0 0 14px #000,0 0 14px #5ec8ff66;font-family:NumFont,var(--body);font-weight:800;font-size:54px;color:#d9fbff;text-shadow:0 0 10px #7fe0ff}
+.pdisp .dl{color:#9fe6ff;margin-right:6px}.pdisp .ph{opacity:.3}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));gap:8px;min-height:0}
+.pk{border-radius:16px;border:3px solid #cdefff;background:linear-gradient(180deg,#1d5fae,#0b2d5e);color:#fff;font:800 34px var(--body);box-shadow:0 4px 0 #021022;min-height:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.pk:active{transform:translateY(3px);box-shadow:0 1px 0 #021022}.pk.fn{font-size:20px;background:linear-gradient(180deg,#3a6c9a,#1b3a5a)}
+.lkwrap{display:flex;justify-content:center;align-items:center;min-height:0}
+.redbtn{width:124px;height:124px;border-radius:50%;border:5px solid #f3f3f3;cursor:pointer;position:relative;color:#fff;font:900 22px/1 var(--body);letter-spacing:1px;text-shadow:0 2px 0 #6a0010;
+ background:radial-gradient(circle at 50% 38%,#ff6b6b 0,#e8102a 45%,#9a0014 80%);box-shadow:0 9px 0 #5a000c,0 12px 22px #000a,inset 0 -8px 16px #6a0010,0 0 0 4px #9a9a9a;transition:transform .08s,box-shadow .08s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.redbtn::before{content:"";position:absolute;left:18%;top:8%;width:64%;height:36%;border-radius:50%;background:linear-gradient(180deg,#ffffffcc,#ffffff00);pointer-events:none}
+.redbtn span{position:relative}
+.redbtn.press,.redbtn:active{transform:translateY(7px);box-shadow:0 2px 0 #5a000c,0 4px 10px #000a,inset 0 -4px 10px #6a0010,0 0 0 4px #9a9a9a}
+.redbtn.dis{filter:grayscale(.65) brightness(.75)}
+.crow{display:grid;grid-template-columns:1fr 78px;align-items:center;padding:0 10px;font-size:19px;font-weight:800;line-height:1.15}.crow small{color:#9fe6ff}
+.cgridp{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:8px;min-height:0}
+.cc{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;background:#fffaf0;border:4px solid #bfe8ff;border-radius:16px;overflow:hidden;color:#3a0a0a;min-height:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cc img{width:100%;height:100%;object-fit:contain;min-height:0;background:#fff}.cc b{font-size:14px;line-height:1.1;text-align:center;padding:2px 4px;background:#e8f6ff}
+.cc.on{border-color:#2fdc5a;box-shadow:0 0 0 3px #fff,0 0 18px #3bff6f}
+.cc i{position:absolute;top:4px;right:4px;width:34px;height:34px;border-radius:50%;background:#2fdc5a;color:#fff;display:grid;place-items:center;font-style:normal;font-size:22px;border:3px solid #fff}
+.cgridp.locked .cc{pointer-events:none}.cgridp.locked .cc:not(.on){opacity:.4}
+.exactc{box-shadow:0 0 0 4px #3bff6f,0 0 40px #3bff6f!important}
