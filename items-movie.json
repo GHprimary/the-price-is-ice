@@ -1,0 +1,86 @@
+[
+ {
+  "checked": "2026-12-12",
+  "id": "m_legLamp",
+  "pool": "small",
+  "name": "Leg Lamp (20\" replica)",
+  "movie": "A Christmas Story",
+  "desc": "Officially licensed NECA light-up replica of the Old Man's major award",
+  "price": 39.99,
+  "store": "NECA Online",
+  "source": "https://store.necaonline.com/products/a-christmas-story-20-inch-leg-lamp-replica",
+  "image": "/items/m_legLamp.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_moose",
+  "pool": "small",
+  "name": "Griswold Moose Mug",
+  "movie": "National Lampoon's Christmas Vacation",
+  "desc": "8 oz glass moose mug, as served at the Griswold Christmas",
+  "price": 19.95,
+  "store": "Walmart",
+  "source": "https://www.walmart.com/ip/National-Lampoon-Christmas-Vacation-Griswold-Glass-Moose-Mug-Holds-8-Ounces/40499026",
+  "image": "/items/m_moose.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_jack",
+  "pool": "small",
+  "name": "Jack Skellington Plush",
+  "movie": "The Nightmare Before Christmas",
+  "desc": "Disney weighted plush of the Pumpkin King",
+  "price": 19.99,
+  "store": "Walmart",
+  "source": "https://www.walmart.com/ip/5118386314",
+  "image": "/items/m_jack.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_grinch",
+  "pool": "small",
+  "name": "Grinch & Max Squishmallows",
+  "movie": "Dr. Seuss' The Grinch",
+  "desc": "Two 5-inch holiday plush: the Grinch and his dog Max",
+  "price": 34.99,
+  "store": "Walmart",
+  "source": "https://www.walmart.com/ip/18618761865",
+  "image": "/items/m_grinch.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_inflgrinch",
+  "pool": "big",
+  "name": "Giant Inflatable Grinch",
+  "movie": "Dr. Seuss' The Grinch",
+  "desc": "Lawn inflatable of the Grinch on his chimney",
+  "price": 148.24,
+  "store": "Walmart",
+  "source": "https://www.walmart.com/ip/Morris-Costumes-5-Ft-6-Airblown-Inflatable-Dr-Seuss-How-the-Grinch-Stole-Christmas-Pop-Up-Grinch-with-Chimney-Outdoor-Yard-Decoration-One-Size/17306306436",
+  "image": "/items/m_inflgrinch.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_pxtrain",
+  "pool": "big",
+  "name": "Lionel Polar Express Train Set",
+  "movie": "The Polar Express",
+  "desc": "Ready-to-run Lionel train set with the Polar Express locomotive",
+  "price": 135.99,
+  "store": "Walmart",
+  "source": "https://www.kohls.com/product/prd-8034441/lionel-the-polar-express-battery-powered-train-set-with-remote-smoke-effects.jsp",
+  "image": "/items/m_pxtrain.jpg"
+ },
+ {
+  "checked": "2026-12-12",
+  "id": "m_pxtree",
+  "pool": "cart",
+  "name": "Polar Express Tree Train",
+  "movie": "The Polar Express",
+  "desc": "Train that runs around the base of the Christmas tree",
+  "price": 71.99,
+  "store": "Walmart",
+  "source": "https://www.walmart.com/ip/Lionel-The-Polar-Express-Christmas-Tree-Train/21122605164",
+  "image": "/items/m_pxtree.jpg"
+ }
+]

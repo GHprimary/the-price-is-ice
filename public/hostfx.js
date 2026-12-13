@@ -17,6 +17,6 @@ SFX.onPlay=(k,d)=>{if(d>0)MUSIC.duck(d*900+200,d>=1.5)};
 // ---- candy-cane curtain opening (start of the game) ----
 // Red velvet theatre curtain: closed at first, parts slowly (CURTAIN_OPEN_MS, ~1.8x the old speed) once the fanfare swells, then fades. The narrator welcomes everyone while it opens.
 const CURTAIN_WAIT=1600,CURTAIN_OPEN_MS=5800;
-function startParty(){MUSIC.start();const c=document.createElement('div');c.id='curtain';c.innerHTML='<div class=val></div><div class="cur l"></div><div class="cur r"></div><div class=curt><div class=curb>🎀</div>❄️ The Price Is Ice ❄️<div class=cursub>with Robert Cane the Third</div></div>';document.body.appendChild(c);
+function startParty(){MUSIC.start();const c=document.createElement('div');c.id='curtain';c.innerHTML='<div class=val></div><div class="cur l"></div><div class="cur r"></div><div class=curt><div class=curb>🎀</div>❄️ The Price Is Ice ❄️<div class=cursub>with Robert Cane III</div></div>';document.getElementById('stage').appendChild(c);
  SFX.play('curtain');NARR.say('welcome',{delay:3800,group:'welcome'});
  setTimeout(()=>c.classList.add('open'),CURTAIN_WAIT);setTimeout(()=>go('host:next'),1500);setTimeout(()=>c.classList.add('gone'),CURTAIN_WAIT+CURTAIN_OPEN_MS+300);setTimeout(()=>c.remove(),CURTAIN_WAIT+CURTAIN_OPEN_MS+1500)}

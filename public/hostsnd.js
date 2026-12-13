@@ -19,6 +19,6 @@ function hostSounds(v,p){if(!p||(typeof MUTED!=='undefined'&&MUTED))return;const
  else if(ph==='reveal'){if(v.revIdx!==p.revIdx||v.step!==p.step){
    if(v.step==='show'){S('card');v.roster.forEach((x,i)=>S('pop',i%12,400+i*90))}
    else if(v.step==='drum'){S('drum',2.4);MUSIC.hushFor(2.5)}
-   else if(v.step==='price'){SFX.stop('drum');S('ding');S(v.exact&&Object.values(v.exact).some(Boolean)?'exact':'correct',0,250);S('score',0,700)}}}
- else if(ph==='cartReveal'){if(v.step==='thaw'&&v.thaw!==p.thaw)S('crack',v.thaw);if(v.step!==p.step){if(v.step==='count'){S('roll')}else if(v.step==='win'){S('fanfare');S('winnerPhone',0,500)}}}
+   else if(v.step==='price'){SFX.stop('drum');S('ding');S('score',0,600)}}}
+ else if(ph==='cartReveal'){if(v.step==='thaw'&&v.thaw!==p.thaw)S('crack',v.thaw);if(v.step!==p.step){if(v.step==='count'){S('roll')}else if(v.step==='win'){}}}
 }

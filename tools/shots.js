@@ -17,6 +17,7 @@ const N=+(process.argv[2]||16),SIZES=[[375,667],[390,844],[393,852],[440,956]];
  const bots=[];for(let i=0;i<N-4;i++){const ws=new WebSocket(B.replace('http','ws'));await new Promise(r=>ws.on('open',r));ws.send(JSON.stringify({t:'join',code,name:['Grandma','Uncle Bob','Kenzie','Dallas','Jen','Sobergranny','Max','Puff N Stuff','Ty','Liv','Sam','Ava','Noah','Mia','Eli','Zoe'][i%16],outfit:AVA.random()}));ws.on('message',()=>{});bots.push(ws)}
  await sleep(2500);await tv.mouse.click(300,1000);await tv.screenshot({path:OUT+'tv-lobby.png'});await shotP('lobby');
  const next=async(ms=1600)=>{await tv.evaluate(()=>go('host:next'));await sleep(ms)};
+ const toPhase=async p=>{for(let i=0;i<80&&(await tv.evaluate(()=>V.phase))!==p;i++)await next(150)};
  await tv.evaluate(()=>startParty());await sleep(3000);await tv.screenshot({path:OUT+'tv-curtain.png'});await sleep(5000);await tv.screenshot({path:OUT+'tv-welcome.png'});
  await next(1500);await tv.evaluate(()=>{});await tv.screenshot({path:OUT+'tv-rules-a.png'});
  // light up rule 3
@@ -31,10 +32,10 @@ const N=+(process.argv[2]||16),SIZES=[[375,667],[390,844],[393,852],[440,956]];
  await next(1800);await tv.screenshot({path:OUT+'tv-reveal-guesses.png'});await shotP('reveal-wait');
  await next(1500);await tv.screenshot({path:OUT+'tv-reveal-drum.png'});
  await next(1600);await tv.screenshot({path:OUT+'tv-reveal-price.png'});await shotP('reveal-price');
- for(let i=0;i<14;i++)await next(150);await sleep(1500);await tv.screenshot({path:OUT+'tv-leaderboard.png'});await shotP('board');
+ await toPhase('board');await sleep(1500);await tv.screenshot({path:OUT+'tv-leaderboard.png'});await shotP('board');
  await next(2000);await tv.screenshot({path:OUT+'tv-round2-intro.png'});await next(800);
  for(let i=0;i<5;i++){bots.forEach(ws=>ws.send(JSON.stringify({t:'guess',v:Math.round(150+Math.random()*900)})));for(const ph of phones){try{await ph.p.click('.pk >> text=5',{timeout:500});await ph.p.click('.pk >> text=0',{timeout:500});await ph.p.click('#lkb',{timeout:500})}catch(e){}}await sleep(900)}
- for(let i=0;i<18;i++)await next(150);await sleep(800);
+ await toPhase('board');await sleep(500);
  const ph0=await tv.evaluate(()=>V.phase);if(ph0!=='roundIntro')for(let i=0;i<6&&(await tv.evaluate(()=>V.phase))!=='roundIntro';i++)await next(200);
  await sleep(1800);await tv.screenshot({path:OUT+'tv-cart-intro.png'});await shotP('cart-intro');
  await next(1500);await tv.screenshot({path:OUT+'tv-cart.png'});
@@ -43,7 +44,7 @@ const N=+(process.argv[2]||16),SIZES=[[375,667],[390,844],[393,852],[440,956]];
  bots.forEach((ws,k)=>ws.send(JSON.stringify({t:'cart',sel:k%2?[0,1,2]:[3,4,5],lock:true})));await phones[1].p.click('#lkb');await sleep(800);await tv.screenshot({path:OUT+'tv-cart-locking.png'});await shotP('cart-locked');
  for(const ph of phones){try{await ph.p.click('#lkb',{timeout:500})}catch(e){}}await sleep(1500);
  await tv.screenshot({path:OUT+'tv-cart-thaw-0.png'});await next(500);await next(500);await next(900);await tv.screenshot({path:OUT+'tv-cart-thaw.png'});
- for(let i=0;i<4;i++)await next(400);await sleep(3600);await tv.screenshot({path:OUT+'tv-cart-totals.png'});await shotP('cart-total');
+ for(let i=0;i<20&&(await tv.evaluate(()=>V.step))!=='count';i++)await next(300);await sleep(3600);await tv.screenshot({path:OUT+'tv-cart-totals.png'});await shotP('cart-total');
  await next(1500);await tv.screenshot({path:OUT+'tv-cart-win.png'});await shotP('cart-win');
  await next(1500);await tv.screenshot({path:OUT+'tv-final-standings.png'});
  await next(3000);await tv.screenshot({path:OUT+'tv-final-podium-mid.png'});await sleep(6000);await tv.screenshot({path:OUT+'tv-winner.png'});await shotP('final');

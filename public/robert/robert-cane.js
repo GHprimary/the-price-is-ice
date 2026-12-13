@@ -1,4 +1,4 @@
-// Robert Cane the Third — animated, lip-synced host for Weakest Elf.
+// Robert Cane III — animated, lip-synced host for Weakest Elf.
 // One inline SVG, transforms on <g> groups, a handful of small mouth/jaw paths rebuilt per frame, one rAF loop.
 import { RC_ART, RC_RIG } from './robert-cane-art.js';
 
@@ -37,7 +37,7 @@ export class RobertCane {
     this.leadMs = opts.leadMs ?? 50;
     this.userOffsetMs = +(localStorage.getItem('rc_lipsync_offset_ms') || 0) || 0;
     this.root = document.createElement('div'); this.root.className = 'rc-host'; container.appendChild(this.root);
-    const svg = this.svg = el('svg', { viewBox:'0 0 864 1152', class:'rc-svg', 'aria-label':'Robert Cane the Third' }, this.root);
+    const svg = this.svg = el('svg', { viewBox:'0 0 864 1152', class:'rc-svg', 'aria-label':'Robert Cane III' }, this.root);
     const R = RC_RIG;
     const defs = el('defs', {}, svg);
     this.mouthClipPath = el('path', {}, el('clipPath', { id:'rc-mclip' }, defs));

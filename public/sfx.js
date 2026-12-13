@@ -39,6 +39,7 @@ const SFX=(()=>{
  // ---- sound effect recipes: each returns its approximate length in seconds (music ducks for that long; 0 = no ducking) ----
  const P={
   tick(){const T=ac.currentTime;bell(T,1760,.09);return 0},
+  rise(i=0){const T=ac.currentTime,m=58+Math.min(30,i*2);glock(T,mf(m),.09);glock(T+.05,mf(m+12),.05);return 0},
   pop(i=1){const T=ac.currentTime;glock(T,mf(72+Math.min(12,i)),.07);return 0},
   correct(){const T=ac.currentTime+.02;jingle(T,4);bell(T,1047);bell(T+.09,1319);bell(T+.18,1568);return .9},
   climb(r=1){const T=ac.currentTime+.02,i=Math.min(9,Math.max(0,r)),f=mf(PENT[i]);glock(T,f,.14);glock(T+.08,f*1.5,.1);tone(T,f/2,.18,'triangle',.07);return .5},
@@ -98,7 +99,7 @@ const SFX=(()=>{
   lockph(){const T=ac.currentTime+.01;tone(T,140,.25,'square',.12,{to:70,sl:.3,a:.002});noise(T,.08,{type:'lowpass',f:1200,v:.3,a:.001});glock(T+.05,mf(84),.08);return .3},
   resume(){const T=ac.currentTime+.02;glock(T,mf(72),.1);glock(T+.1,mf(79),.1);glock(T+.2,mf(84),.12);jingle(T+.2,4,.04,.4);return .6}};
  const last={};
- const play=(k,a)=>{try{if(typeof MUTED!=='undefined'&&MUTED)return;const n=Date.now();if(last[k]&&n-last[k]<(k==='pop'?60:200))return;last[k]=n;if(!P[k]||!run())return;const d=P[k](a);if(SFX.onPlay)SFX.onPlay(k,d,a)}catch(e){console.warn('sfx',k,e)}};
+ const play=(k,a)=>{try{if(typeof MUTED!=='undefined'&&MUTED)return;const n=Date.now();if(last[k]&&n-last[k]<(k==='pop'||k==='rise'?60:200))return;last[k]=n;if(!P[k]||!run())return;const d=P[k](a);if(SFX.onPlay)SFX.onPlay(k,d,a)}catch(e){console.warn('sfx',k,e)}};
  const stop=k=>{if(k==='drum'&&ROLL&&ac){const r=ROLL;ROLL=null;r.gain.cancelScheduledValues(ac.currentTime);r.gain.setTargetAtTime(0,ac.currentTime,.04)}};
  const lib={get:()=>get(),run,tone,noise,kick,snare,clap,hat,timp,crash,bell,glock,jingle,brass,mf,get mb(){get();return mb},get sb(){get();return sb}};
  return{play,stop,unlock,lib,names:Object.keys(P),_test(c){TEST=true;setup(c)},_P:P,onPlay:null}})();

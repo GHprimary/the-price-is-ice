@@ -1,4 +1,4 @@
-# Robert Cane the Third: animated lip-synced host (phase 1, standalone)
+# Robert Cane III: animated lip-synced host (phase 1, standalone)
 
 Files
 - robert-cane.js: player module (class RobertCane, export SHAPES). One inline SVG with transforms on <g> groups and one requestAnimationFrame loop.

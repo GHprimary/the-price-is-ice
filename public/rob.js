@@ -1,4 +1,4 @@
-// Robert Cane the Third on the TV: idle animation from robert-cane.js, speech bubbles (no voice yet), a short mouth flap per bubble, gestures.
+// Robert Cane III on the TV: idle animation from robert-cane.js, speech bubbles (no voice yet), a short mouth flap per bubble, gestures.
 import { RobertCane } from '/robert/robert-cane.js';
 const el=document.createElement('div');el.id='rob';el.innerHTML='<div class=rbody></div><div class=rbub></div>';document.getElementById('stage').appendChild(el);
 // a generic 0.9 s mouth movement clip (no lip sync: just a short "talking" flap while a bubble appears)

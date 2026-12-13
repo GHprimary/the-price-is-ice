@@ -53,7 +53,7 @@ function render(){const v=V;if(!v)return;
  if(ph==='welcome'||ph==='rules')return card(v,'📺 Watch the TV','❄️','The Price Is Ice','<p>Robert is explaining the rules on the TV.</p>');
  if(ph==='roundIntro')return card(v,'🔔 Get ready',v.cart?'🧊':v.size==='small'?'🧸':'📺',esc(v.roundName),'<p>'+(v.cart?'Pick 3 items that add up closest to <b>$500</b>.':'5 '+(v.size==='small'?'small':'BIG')+' items. Guess each price!')+'</p>');
  if(v.screen==='guess'){if(PADK!==v.idx+':'+v.round){PADK=v.idx+':'+v.round;PAD=''}
-  const top='<div class="panel itr"><img src="'+v.item.image+'" alt=""><div class=itn><small>ITEM '+(v.idx+1)+' OF '+v.n+'</small><b>'+esc(v.item.name)+'</b></div>'+bcd(v,'ph sm')+'</div>';
+  const top='<div class="panel itr"><img src="'+v.item.image+'" alt=""><div class=itn><small>ITEM '+(v.idx+1)+' OF '+v.n+'</small><b>'+esc(v.item.name)+'</b>'+(v.item.movie?'<em class=mv>From: '+esc(v.item.movie)+'</em>':'')+'</div>'+bcd(v,'ph sm')+'</div>';
   if(v.myGuess!=null)return R('66px 84px minmax(0,1fr)',me(v,'🔒 Locked in!')+top+'<div class="panel card2"><div class=big>🔒</div><h1>Locked in!</h1><h2>$'+F(v.myGuess)+'</h2><p>Waiting for everyone else…</p></div>');
   return R('66px 84px 76px minmax(0,1fr) 128px',me(v,'💲 Guess the price!')+top+'<div class=pdisp id=pd>'+padDisp()+'</div><div class=pad>'+['1','2','3','4','5','6','7','8','9','C','0','<'].map(k=>'<button class="pk '+(k==='C'||k==='<'?'fn':'')+'" onclick="padKey(\''+k+'\')">'+(k==='<'?'⌫':k==='C'?'Clear':k)+'</button>').join('')+'</div>'+LOCK(!PAD,'lockGuess()'))}
  if(v.screen==='reveal'){const g=v.myGuess==null?'—':'$'+F(v.myGuess);
